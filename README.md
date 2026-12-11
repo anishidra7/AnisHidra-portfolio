@@ -230,25 +230,17 @@
 
     =>  Live Portfolio  ---> https://anishidra.com
 
-    =>  GitHub          ---> https://github.com/anishidra76
-                        --->  @anishidra76
+    =>  LinkedIn        ---> https://linkedin.com/in/anishidra7
+                        --->  @anishidra7
 
-    =>  LinkedIn        ---> https://linkedin.com/in/anishidra76
-                        --->  @anishidra76
+    =>  GitHub          ---> https://github.com/anishidra7
+                        --->  @anishidra7
 
-    =>  Discord         ---> https://discord.com/users/1522648106154463356
-                        --->  @anishidra76
+    =>  X (Twitter)     ---> https://x.com/anishidra7
+                        --->  @anishidra7
 
-    =>  X (Twitter)     ---> https://x.com/anishidra76
-                        --->  @anishidra76
-
-    => Email            ---> anishidracontact@gmail.com
-
-    => Whatsapp         ---> https://wa.me/message/5B6WBDXWYVSWM1
-                        --->  +213541174042
-                    
-    => Telegram         ---> https://t.me/anishidra76
-                        --->  @anishidra76
+    => Instagram         ---> https://instagram.com/anishidra7
+                        --->  @anishidra7
 
 
 
