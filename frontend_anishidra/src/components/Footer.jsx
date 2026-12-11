@@ -7,7 +7,7 @@ export default function Footer() {
                 <p>&copy; 2026 Anis Hidra. All rights reserved.</p>
 
                 <div>
-                    <div className="footer-socials sc">
+                    
                         <a
                             href="https://linkedin.com/in/anishidra76"
                             target="_blank"
@@ -40,7 +40,7 @@ export default function Footer() {
                         >
                             <i className="fa-brands fa-instagram"></i>
                         </a>
-                    </div>
+                    
                 </div>
             </footer>
         </>
