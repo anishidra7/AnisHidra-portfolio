@@ -4,7 +4,6 @@ import Home from "./pages/Home.jsx";
 import About from "./pages/About";
 import Skills from "./pages/Skills";
 import Qualifications from "./pages/Qualifications";
-import Achievements from "./pages/Achievements.jsx";
 import Projects from "./pages/Projects";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
@@ -405,7 +404,6 @@ export default function App() {
                     <About />
                     <Skills />
                     <Qualifications openModal={openModal} />
-                    <Achievements />
                     <Projects />
                     <Services />
                     <Contact />
