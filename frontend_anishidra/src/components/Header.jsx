@@ -6,7 +6,6 @@ const NAV_ITEMS = [
     { id: "about", icon: "fa-user", label: "About" },
     { id: "skills", icon: "fa-laptop-code", label: "Skills" },
     { id: "qualifications", icon: "fa-star", label: "Qualifications" },
-    { id: "achievements", icon: "fa-award", label: "Achievements" },
     { id: "projects", icon: "fa-diagram-project", label: "Projects" },
     { id: "services", icon: "fa-list-check", label: "Services" },
     { id: "contact", icon: "fa-envelope", label: "Contact" },
