@@ -192,16 +192,12 @@ export default function Contact() {
 
                     <div className="contact-info">
                         <div className="info-item">
-                            <i className="fa-solid fa-envelope"></i>
-                            <span data-nosnippet>anishidracontact@gmail.com</span>
-                        </div>
-                        <div className="info-item">
                             <i className="fa-brands fa-whatsapp"></i>
-                            <span data-nosnippet>+213 541 174 042</span>
+                            <span data-nosnippet>@anishidra7</span>
                         </div>
                         <div className="info-item">
                             <i className="fa-brands fa-telegram"></i>
-                            <span>@anishidra76</span>
+                            <span>@anishidra7</span>
                         </div>
                     </div>
                 </div>
