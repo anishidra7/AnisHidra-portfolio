@@ -26,7 +26,7 @@ export default function Home() {
                     <h1 className="gradient-text">Anis Hidra</h1>
                     <p className="hero-eyebrow">
                         <TypeAnimation
-                            sequence={["Full Stuck Web Developer", 2000, ""]}
+                            sequence={["AI & Software Developer", 2000, ""]}
                             speed={50}
                             repeat={Infinity}
                         />
