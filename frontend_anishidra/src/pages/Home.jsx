@@ -33,14 +33,6 @@ export default function Home() {
                     </p>
                     <div className="sidebar-socials">
                         <a
-                            href="https://github.com/anishidra76"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="GitHub"
-                        >
-                            <i className="fa-brands fa-github"></i>
-                        </a>
-                        <a
                             href="https://linkedin.com/in/anishidra76"
                             target="_blank"
                             rel="noopener noreferrer"
@@ -49,12 +41,12 @@ export default function Home() {
                             <i className="fa-brands fa-linkedin"></i>
                         </a>
                         <a
-                            href="https://discord.com/users/1522648106154463356"
+                            href="https://github.com/anishidra76"
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label="Discord"
+                            aria-label="GitHub"
                         >
-                            <i className="fa-brands fa-discord"></i>
+                            <i className="fa-brands fa-github"></i>
                         </a>
                         <a
                             href="https://x.com/anishidra76"
@@ -63,6 +55,14 @@ export default function Home() {
                             aria-label="X (Twitter)"
                         >
                             <i className="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a
+                            href="https://instagram.com/anishidra76"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                        >
+                            <i className="fa-brands fa-instagram"></i>
                         </a>
                     </div>
                     <div className="hero-cta">
